@@ -35,6 +35,13 @@ Aplikasi ini menyediakan tampilan pengelolaan file yang menyerupai File Explorer
 3. Jalankan kode programnya.
 4. Gunakan fitur yang tersedia untuk mengelola file dan folder.
 
+## Tips Jika Compile Gagal
+1. Kalian buka Tools.
+2. Pilih Compiler Option
+3. Di Menu General : 1. Compiler : -std=c++11
+                     2. Linker : -static-libgcc -lcomctl32 -lgdi32 -lshell32 -lcomdlg32 -
+                        lgdiplus
+
 ## Struktur File
 - `projekVFSSistemBerkas.cpp` — Source code program.
 
